@@ -1,0 +1,22 @@
+﻿campo,descripcion
+item_id,Identificador único del ítem de checklist
+checklist_id,"Identificador del checklist fuente, por ejemplo AGR o COM"
+fuente_origen,Documento o fuente desde donde se obtuvo el ítem
+sector,"Sector de origen del documento, no limita su uso futuro"
+alcance,Indica que el ítem puede adaptarse a distintos rubros
+aplicable_rubros,Rubros generales donde podría aplicar el ítem
+codigo_item,Código original del ítem en la lista fuente
+categoria_preventiva,Tema preventivo principal asociado al ítem
+normativa_base,Normativa o lista base asociada
+pregunta_checklist,Pregunta o requisito que será evaluado en terreno
+norma_legal,"Artículo, decreto o referencia normativa asociada"
+tipo_aplicabilidad,"Transversal, sectorial, condicional o por revisar"
+rubros_especificos,Rubros o actividades donde el ítem tiene mayor aplicación
+condicion_aplicacion,Condición que determina cuándo aplica el ítem
+respuesta,"Resultado de evaluación: cumple, no cumple o no aplica"
+observacion,Comentario técnico levantado durante la evaluación
+evidencia,Ruta o referencia a foto/documento asociado
+criticidad,Nivel de criticidad del hallazgo
+accion_correctiva,Acción propuesta para corregir el incumplimiento
+responsable,Responsable asignado para la acción correctiva
+fecha_compromiso,Fecha comprometida para cerrar la acción

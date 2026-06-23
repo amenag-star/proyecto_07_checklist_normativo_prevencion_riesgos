@@ -1,0 +1,9 @@
+﻿rubro_id,rubro,descripcion
+RUB-001,Comercio,"Locales comerciales, bodegas, atención de público, retail"
+RUB-002,Agrícola,"Faenas agrícolas, packing, bodegas, maquinaria agrícola"
+RUB-003,Industria,"Procesos industriales, talleres, producción, mantenimiento"
+RUB-004,Construcción,"Obras, montaje, trabajos temporales, contratistas"
+RUB-005,Servicios,"Empresas de servicios generales, soporte, mantención"
+RUB-006,Oficinas,Ambientes administrativos y trabajo de oficina
+RUB-007,Contratistas,Empresas contratistas o subcontratistas
+RUB-999,Otro,Rubro no clasificado inicialmente

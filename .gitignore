@@ -1,0 +1,10 @@
+data/raw/* 
+!data/raw/README.md 
+**/.ipynb_checkpoints/ 
+__pycache__/ 
+*.db 
+*.sqlite 
+*.sqlite3 
+app/datos_empresas/ 
+app/informes_generados/ 
+app/evidencias/ 

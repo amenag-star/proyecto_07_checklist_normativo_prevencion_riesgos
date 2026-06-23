@@ -1,0 +1,27 @@
+﻿campo,tipo,descripcion
+empresa_id,texto,Identificador interno anonimizado de la empresa
+razon_social,texto,Razón social o nombre de fantasía
+rut_empresa,texto,"RUT empresa, solo para uso interno; no publicar"
+rubro,texto,Rubro principal de la empresa
+actividad,texto,Actividad económica o proceso evaluado
+faena,texto,Nombre o identificación de la faena evaluada
+region,texto,Región de la faena
+comuna,texto,Comuna de la faena
+direccion_faena,texto,"Dirección de la faena, solo para uso interno"
+organismo_administrador,texto,"ACHS, Mutual, IST, ISL u otro"
+nombre_solicitante,texto,Persona que solicita la evaluación
+cargo_solicitante,texto,Cargo de la persona solicitante
+contacto_solicitante,texto,"Correo o teléfono, solo uso interno"
+fecha_evaluacion,fecha,Fecha de aplicación del checklist
+evaluador,texto,Nombre del evaluador
+trabajadores_hombres,numero,Cantidad de trabajadores hombres
+trabajadoras_mujeres,numero,Cantidad de trabajadoras mujeres
+trabajadores_sin_informacion,numero,Cantidad sin información de sexo
+total_trabajadores,numero,Total calculado o informado
+trabajadores_propios,numero,Cantidad de trabajadores propios
+trabajadores_contratistas,numero,Cantidad de trabajadores contratistas
+trabajadores_extranjeros,numero,Cantidad de trabajadores extranjeros
+nacionalidades_predominantes,texto,"Nacionalidades principales, uso preventivo interno"
+idioma_principal,texto,Idioma principal de la dotación
+requiere_apoyo_idioma,si_no,Indica si se requiere apoyo de idioma
+requiere_material_visual,si_no,"Indica si se requiere apoyo visual, pictogramas o material gráfico"
