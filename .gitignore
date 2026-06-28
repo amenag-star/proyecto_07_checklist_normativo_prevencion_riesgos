@@ -8,3 +8,26 @@ __pycache__/
 app/datos_empresas/ 
 app/informes_generados/ 
 app/evidencias/ 
+
+# App local no publicada en esta versión parcial
+app/
+
+# Fuentes originales no publicables
+data/raw/*
+!data/raw/README.md
+
+# Texto extraído completo desde documentos fuente
+outputs/reportes/texto_extraido_*.csv
+outputs/reportes/articulos_ds594_*.csv
+
+# Copias de notebooks de trabajo
+notebooks/*1.ipynb
+notebooks/*2.ipynb
+
+# Checkpoints
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Inventarios internos de archivos fuente
+outputs/reportes/inventario_archivos_fuente*.csv
